@@ -71,7 +71,10 @@ pub mod tls;
 pub mod verifier;
 pub use async_recursion;
 #[cfg(target_os = "linux")]
-pub use users;
+pub use uzers;
+#[cfg(target_os = "linux")]
+#[doc(hidden)]
+pub use uzers as users;
 pub use libloading;
 #[cfg(target_os = "linux")]
 pub use x11;
